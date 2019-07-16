@@ -8,7 +8,7 @@ Active configurations will be used by the every project instance.
 
 ### Deploy
 
-In a pull request you have to have 3 links in the description:
+In a pull request you have to have 2 links in the description:
 - `Create QA instance` - deploy current branch
 - `Create custom QA instance` - configure the branch(es) to deploy
 
