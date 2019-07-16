@@ -1,4 +1,4 @@
-At this point it's supposed that you have a project and created a pull request within the repository you selected while installing the Github App
+At this point You supposed to have a project and created a pull request within the repository you selected while installing the Github App
 
 ### Project Deployment Configurations
 
