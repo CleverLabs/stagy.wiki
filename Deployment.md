@@ -2,9 +2,9 @@ At this point You supposed to have a project and created a pull request within t
 
 ### Project Deployment Configurations
 
-!__before deploy__ Open the project configurations, and create/enable deployment configurations. Each configuration is the repository you selected in the Github App.
+!__before deploy__ Open the project configurations, and create/activate at least one repository, which will be deployed.
 
-Active configurations will be used by the every project instance.
+Active repositories will be used by the every project instance.
 
 ### Deploy
 
@@ -14,10 +14,10 @@ In a pull request you have to have 2 links in the description:
 
 ### Multiple deployment
 
-- Enable multiple deployment configurations on the project configuration page
-- Push `Create QA instance` link. DeployQA will deploy branch of the PR, and for the other deployment configuration it uses master
+- Enable multiple repositories on the project configuration page
+- Push `Create QA instance` link. DeployQA will deploy branch of the PR, and for the other repositories it will use master
 
-If you want to deploy custom branches for each deployment configuration:
+If you want to deploy custom branches for each repository:
 - Use `Create custom QA instance` link
 - Provide certain branches and deploy them
 
