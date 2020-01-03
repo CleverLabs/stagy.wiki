@@ -5,4 +5,4 @@
 
 **Auth Info** - OAuth2 information provided by the Github/Gitlab
 
-[[images/user_diagram.png]]
+[[images/authentication/user_diagram.png]]
