@@ -5,4 +5,4 @@
 
 **Auth Info** - OAuth2 information provided by the Github/Gitlab
 
-[[images/authentication/user_diagram.png]]
+![diagram](https://github.com/CleverLabs/deployqa.wiki/images/authentication/users_diagram.png)
